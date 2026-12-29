@@ -1,4 +1,8 @@
-
+-- ============================================================================
+-- TzuanLogEnv (.lph) Luraph Deobfuscator — Luraph v15.2 (devirt + luaclean + prettify)
+-- Discord https://discord.com/invite/usv255Pw4t
+-- Time: 1428316.02 ms | Strings: 3000 | URLs: 15 | Webhooks: 1
+-- ============================================================================
 
 local function __geniter(f, s, var)
 	local c = coroutine.wrap(function(a, b, v)
